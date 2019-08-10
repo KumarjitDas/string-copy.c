@@ -21,4 +21,6 @@ main()
 
     StringCopy(src, dst);
     printf("Copied string: \"%s\"\n", dst);
+
+    return 0;
 }
